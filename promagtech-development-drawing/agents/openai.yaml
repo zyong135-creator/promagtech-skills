@@ -1,0 +1,4 @@
+interface:
+  display_name: "生成开发图纸"
+  short_description: "生成或修改谱磁单页A3开发工程图，包含三视图、结构尺寸、原理图与参数"
+  default_prompt: "使用 $promagtech-development-drawing，根据当前产品要求生成或更新一张A3开发图纸。"
