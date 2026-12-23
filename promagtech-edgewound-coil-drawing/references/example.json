@@ -1,0 +1,21 @@
+{
+  "revision": "A3",
+  "date": "2026-11-17",
+  "source_note": "扁平线立绕线圈参数化示例（示意参数，非真实产品）",
+  "shared": {
+    "bore": 20.0,
+    "od": 36.0,
+    "thickness": 1.0,
+    "width": 8.0,
+    "lead_center_distance": 15.0,
+    "projection": 6.0,
+    "solder_length": 5.0,
+    "winding_factor": 1.2,
+    "minimum_bore": 19.0,
+    "maximum_od": 36.0
+  },
+  "coils": [
+    {"number": "PMT-EWC-DEMO-05T", "turns": 5, "minimum_height": 5.0},
+    {"number": "PMT-EWC-DEMO-12T", "turns": 12}
+  ]
+}
