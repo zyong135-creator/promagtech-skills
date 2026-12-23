@@ -1,0 +1,5 @@
+interface:
+  display_name: "谱磁电感电性能测试报告"
+  short_description: "从开发图、仪器记录和用户确认编制电感电性能测试报告"
+  default_prompt: "用 $promagtech-electrical-test-report 根据附件和本项目的判据出一份电感测试报告。"
+
